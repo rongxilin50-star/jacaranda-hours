@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eae7f1">
+  <title>Jacaranda Hours · 花影时分</title>
+  <link rel="icon" href="./petal.svg" type="image/svg+xml">
+</head>
+<body>
+  <main class="exhibition">
+    <header class="masthead">
+      <div class="wordmark"><img src="./petal.svg" alt=""><span>JACARANDA<br>HOURS</span></div>
+      <div class="edition">悉尼港<span></span>数字风景</div>
+    </header>
+    <div class="layout">
+      <section class="intro" aria-labelledby="title">
+        <div class="overline"><i></i> SYDNEY, AUSTRALIA</div>
+        <h1 id="title">Jacaranda<br><em>Hours</em><b>.</b></h1>
+        <div class="subtitle" lang="zh-CN">花影时分</div>
+        <p>一阵风穿过花冠，<br>港湾把光折成细碎的字。</p>
+        <div class="time-controls" aria-label="选择时段">
+          <div class="section-label">时段 <span>LIGHT STUDY</span></div>
+          <div class="segments">
+            <button data-period="0" aria-pressed="true"><span class="swatch day"></span>白天</button>
+            <button data-period="1" aria-pressed="false"><span class="swatch dusk"></span>傍晚</button>
+            <button data-period="2" aria-pressed="false"><span class="swatch night"></span>夜晚</button>
+          </div>
+          <button class="auto" id="auto" aria-pressed="false"><span class="toggle" aria-hidden="true"></span>自动轮播</button>
+        </div>
+      </section>
+      <section class="viewer" aria-label="悉尼港动态三维风景">
+        <div class="frame" id="frame">
+          <div class="art" id="art" data-period="0">
+            <canvas id="scene" aria-label="蓝花楹树下的悉尼港"></canvas>
+            <div class="art-top"><span><i></i> <span id="scene-label">午后 · 01</span></span><span>33°51′ S&nbsp;&nbsp; 151°12′ E</span></div>
+            <div class="art-bottom"><span>PORT JACKSON</span><span>SYDNEY HARBOUR</span></div>
+            <div id="failure" role="alert" hidden>无法启动 WebGL 2。请使用支持硬件加速的浏览器。</div>
+          </div>
+          <div class="toolbar" aria-label="场景控制">
+            <button id="pause" aria-pressed="false" title="暂停"><span aria-hidden="true">Ⅱ</span><span>暂停</span></button>
+            <button id="sun" aria-pressed="true" title="阳光"><span aria-hidden="true">☼</span><span>阳光</span></button>
+            <button id="detail" aria-pressed="false" title="字符精细度"><span aria-hidden="true">░</span><span>精细</span></button>
+            <div class="spacer"></div>
+            <button id="quiet" aria-pressed="false" title="纯享"><span aria-hidden="true">◇</span><span>纯享</span></button>
+            <button id="full" aria-pressed="false" title="全屏"><span aria-hidden="true">⛶</span><span>全屏</span></button>
+          </div>
+        </div>
+        <div class="caption"><span><i></i> 触碰水面泛起涟漪，轻点草地唤来微风</span><span>实时三维 · 字符画</span></div>
+      </section>
+    </div>
+    <footer><span>JACARANDA HOURS</span><span>FLOWERS, LIGHT &amp; TIDE</span></footer>
+  </main>
+  <button id="exit-quiet" hidden>退出纯享 <kbd>Esc</kbd></button>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

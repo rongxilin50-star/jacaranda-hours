@@ -1,0 +1,19 @@
+{
+  "name": "sydney-in-bloom",
+  "version": "1.0.0",
+  "description": "悉尼港蓝花楹动态字符画",
+  "scripts": {
+    "test": "node checks/browser.mjs",
+    "dev": "vite",
+    "build": "vite build && node scripts/standalone.mjs",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.2",
+    "vite": "8.4.2"
+  }
+}
